@@ -4,7 +4,7 @@
 # form zero-field, and survive Railway's root-owned volumes):
 # - PORT: upstream nginx listens on a hardcoded :80 in BOTH
 #   /etc/nginx/nginx.conf and /etc/nginx/http.d/default.conf (verified
-#   in ellite/Wallos v5.10.4). Railway injects PORT at runtime, so
+#   in ellite/Wallos v6.1.1). Railway injects PORT at runtime, so
 #   entrypoint.sh rewrites both listen lines to $PORT on every boot,
 #   before handing off to the upstream startup.sh. The rewrite runs
 #   first, so startup.sh's own IPv6 sed (which only matches ":80")
@@ -44,8 +44,8 @@
 #   proves the web server is up; it is not a database check.
 #   (The LimeSurvey release hit the same dotted-path rejection.)
 #
-# Upstream: Wallos v5.10.4 (GPL-3.0), image pinned by manifest
-# digest, verified 2026-11-07 via the Docker Hub API
+# Upstream: Wallos v6.1.1 (GPL-3.0), image pinned by manifest
+# digest, verified 2026-12-14 via the Docker Hub API
 # (multi-arch manifest-list digest below). NOTE: the FROM uses the
 # digest WITHOUT a tag — Railpack 0.43.0 fails to detect a Dockerfile
 # whose FROM carries both a tag and a digest (redeploys die in the
@@ -54,8 +54,8 @@
 # Railpack (verified 2026-11-05 — TimeTagger's digest-only FROM is
 # the precedent).
 
-# bellamy/wallos:5.10.4
-FROM bellamy/wallos@sha256:78b73a32ae24bcca67d6f4b96ca76fe29ee8da5e8df1769df1e612a4e776c904
+# bellamy/wallos:6.1.1
+FROM bellamy/wallos@sha256:baa4217cd07cfa10730b451a70d1b6da61e5d3f947f2db33f27ee5c578d935cc
 
 USER root
 

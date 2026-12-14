@@ -6,7 +6,7 @@
 # - PORT: Railway injects PORT at runtime. Upstream nginx listens on
 #   a hardcoded :80 in /etc/nginx/nginx.conf and
 #   /etc/nginx/http.d/default.conf (verified in ellite/Wallos
-#   v5.10.4). Rewrite both listen lines to $PORT on every boot.
+#   v6.1.1). Rewrite both listen lines to $PORT on every boot.
 #   IPv6-disabled kernels get an IPv4-only listen line, mirroring
 #   the upstream guard in startup.sh (which then becomes a no-op:
 #   its own sed only matches ":80"). Fail loud if the remap did

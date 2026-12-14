@@ -54,4 +54,4 @@ One volume mounted at `/data` holds both persistent directories: `/data/db` (the
 
 - Plan tier: works on Railway's entry tiers; a single always-on service with a persistent volume.
 - RAM needs: light — one PHP + nginx service, ~19 MB at rest, no companion database or cache service.
-- Upstream: [Wallos v5.10.4](https://github.com/ellite/Wallos) (GPL-3.0), image pinned by manifest digest.
+- Upstream: [Wallos v6.1.1](https://github.com/ellite/Wallos) (GPL-3.0), image pinned by manifest digest.
